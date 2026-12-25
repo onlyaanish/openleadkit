@@ -1,0 +1,4 @@
+name,email,phone
+Example Cafe,cafe@example.com,+12025550123
+Example Studio,studio@example.com,+12025550124
+Duplicate Cafe,CAFE@EXAMPLE.COM,+12025550123
